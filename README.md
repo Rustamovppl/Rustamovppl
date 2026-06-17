@@ -11,6 +11,7 @@
 | Project | What it is |
 |---|---|
 | `rag-eval-lab` | Provider-agnostic RAG evaluation lab — Anthropic/OpenAI/Cohere/Ollama (Llama·Mistral), quality metrics, MLflow tracking, and A/B significance testing |
+| `llm-finetune-lab` | LoRA / QLoRA fine-tuning of open-source models (DistilBERT → Llama/Mistral) — Colab notebook + training script |
 | `txn-categorizer` | Hybrid bank-transaction categorizer — rules + Claude (structured output), with an evaluation harness, FastAPI service, token-cost accounting, and Prometheus `/metrics` |
 | [MotionKit](https://motionkit.co) | MCP server + motion-spec library for AI coding agents |
 | `mcp-quickstart` | Minimal, tested MCP server in Python (with CI) |
