@@ -10,6 +10,7 @@
 ### Pinned work
 | Project | What it is |
 |---|---|
+| `txn-categorizer` | Hybrid bank-transaction categorizer — rules + Claude (structured output), with an evaluation harness, FastAPI service, and token-cost accounting |
 | [MotionKit](https://motionkit.co) | MCP server + motion-spec library for AI coding agents |
 | `mcp-quickstart` | Minimal, tested MCP server in Python (with CI) |
 | `rag-mini` | Small RAG pipeline — LangChain + Claude + local embeddings |
